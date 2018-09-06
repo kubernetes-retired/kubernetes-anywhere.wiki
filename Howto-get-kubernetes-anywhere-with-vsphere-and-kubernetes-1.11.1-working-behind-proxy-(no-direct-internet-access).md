@@ -42,13 +42,13 @@ Use following Options for kubernetes v1.11.1 : <br>
 `.phase2.installer_container="docker.io/cnastorage/k8s-ignition:v1.8-dev-release"`<br>
 `.phase2.docker_registry="gcr.io/google-containers"`<br>
 <br>
-now we have to say the nodes, that docker must need a proxy:<br>
+now we have to say the nodes, that docker need a proxy:<br>
 edit file: kubernetes-anywhere/phase1/vsphere/configure-vm.sh near line 60 (after echo "${nodes_dns_mappings}" >> /etc/hosts) <br>
 <br>
 add these lines : <br>
 `echo 'HTTP_PROXY=\"http:///10.10.80.98:8080/\"' >> /etc/default/docker   <br> `
 `echo 'HTTPS_PROXY=\"http:///10.10.80.98:8080/\"' >> /etc/default/docker`<br>
-`echo 'NO_PROXY="localhost,127.0.0.1,10.10.100.6,10.10.10.102,10.10.10.103,10.10.10.104,10.10.10.105,10.10.10.106"' >> /etc/default/docker`<br>
+`echo 'NO_PROXY=\"localhost,127.0.0.1,10.10.100.6,10.10.10.102,10.10.10.103,10.10.10.104,10.10.10.105,10.10.10.106\"' >> /etc/default/docker`<br>
 <br>
 save the file...<br>
 <br>
