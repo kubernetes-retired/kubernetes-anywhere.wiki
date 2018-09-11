@@ -16,7 +16,7 @@ Edit /etc/sysconfig/proxy<br>
 `USE_PROXY=yes`<br>
 `HTTP_PROXY="http://10.XXX.XXX.XXX:8080/"`<br>
 `HTTPS_PROXY="http://10.XXX.XXX.XXX:8080/"`<br>
-`NO_PROXY="127.0.0.1, localhost, 10.89.200.6,10.10.10.102, 10.10.10.103, 10.10.10.104, 10.10.10.105, 10.10.10.106" `<br>
+`NO_PROXY="127.0.0.1, localhost, 10.10.100.6,10.10.10.102, 10.10.10.103, 10.10.10.104, 10.10.10.105, 10.10.10.106" `<br>
 <br>
 
 Dont forget to delete the machine-id!
