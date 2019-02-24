@@ -1,1 +1,1 @@
-Welcome to the kubernetes-anywhere wiki! BY: MOHAMMED ISRAIL
+Welcome to the kubernetes-anywhere wiki!
